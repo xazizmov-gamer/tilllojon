@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Tilyo — 5 tilni gaplar bilan o‘rgan</title>
+<meta name="claude:search" content="Uzbek-language learning web app for English, IT English, Turkish, Russian, Korean and Chinese phrases. Sign up, practise phrases with audio, watch YouTube lessons, take translation tests and earn a monthly certificate. Resembles Duolingo-style phrasebook sites.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9f1ee;--ink:#10303f;--mut:#51707c;--card:#fff;--line:#c4d6d1;--blue:#2540ff;--sun:#ffd23f;--ok:#12805c;--bad:#c23a3a;--onb:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1f28;--ink:#e6f1ee;--mut:#8fb0ba;--card:#14303c;--line:#28485a;--blue:#7d8cff;--ok:#4fd1a1;--bad:#ff8585;--onb:#0d1f28}}
+:root[data-theme=dark]{--bg:#0d1f28;--ink:#e6f1ee;--mut:#8fb0ba;--card:#14303c;--line:#28485a;--blue:#7d8cff;--ok:#4fd1a1;--bad:#ff8585;--onb:#0d1f28}
+*{box-sizing:border-box}html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:20px}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em}
+.serif{font-family:Newsreader,Georgia,serif}
+.logo{font-weight:800;font-size:22px}.logo i{display:inline-block;width:14px;height:14px;background:var(--sun);border-radius:50%;margin-right:6px;border:2px solid var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;padding:6px 0 28px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.big{font-size:clamp(60px,12vw,128px);font-weight:800;color:var(--blue);min-height:1.1em;transition:opacity .3s}
+.hero h1{font-size:clamp(30px,5vw,50px);margin:10px 0 14px}.hero p{color:var(--mut);max-width:44ch}
+.box{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.box h2{font-size:24px;margin-bottom:12px}
+input,select,textarea{width:100%;padding:11px 12px;margin:0 0 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{display:inline-block;padding:11px 18px;border:2px solid var(--ink);border-radius:999px;background:var(--sun);color:#10303f;font:700 15px inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink)}.btn:active{transform:translateY(1px)}
+.link{background:none;border:0;color:var(--blue);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+.rows{margin-top:56px}.rows div{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:16px 0;border-top:1.5px solid var(--line)}
+.rows h3{font-size:20px}.rows p{margin:0;color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:12px 0 40px}.steps div{border-left:4px solid var(--blue);padding-left:14px}.steps b{font-size:22px}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:2px solid var(--ink);margin-bottom:18px}
+nav.tabs button{border:0;background:none;color:var(--mut);font:700 15px inherit;font-family:inherit;padding:10px 14px;cursor:pointer;white-space:nowrap;border-radius:10px 10px 0 0}
+nav.tabs button.on{background:var(--ink);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.chips button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:6px 12px;border-radius:999px;font:600 14px inherit;font-family:inherit;cursor:pointer}.chips button.on{background:var(--blue);color:var(--onb);border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{border-top:4px solid var(--sun);padding-top:8px}.stat b{font-size:38px;display:block;line-height:1}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--blue)}
+.ph{font-family:Newsreader,serif;font-size:clamp(28px,5vw,44px);line-height:1.15;margin:8px 0}
+.list>div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 0;border-top:1.5px solid var(--line)}
+.list .serif{font-size:22px}.list small{color:var(--mut);display:block}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--card);color:var(--ink);font:600 16px inherit;font-family:inherit;cursor:pointer}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--bad);color:#fff;border-color:var(--bad)}
+.note{color:var(--mut);font-size:14px}.warn{background:var(--sun);color:#10303f;padding:10px 14px;border-radius:10px;font-weight:700;margin-bottom:12px}
+.cert{border:3px double var(--ink);padding:36px;text-align:center;background:var(--card);border-radius:6px}.cert h2{font-family:Newsreader,serif;font-size:36px}.cert .nm{font:italic 500 42px Newsreader,serif;color:var(--blue);margin:10px 0}
+.hide{display:none!important}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+@media(max-width:760px){.hero,.steps,.grid{grid-template-columns:1fr}.rows div{grid-template-columns:1fr;gap:4px}.box{box-shadow:4px 4px 0 var(--ink)}}
+@media print{.top,nav.tabs,.chips,.noprint{display:none!important}body{background:#fff}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap" id="land">
+<header><div class="logo"><i></i>Tilyo</div></header>
+<section class="hero">
+<div><div class="big serif" id="greet" aria-live="off">Hello</div>
+<h1>5 ta tilni tayyor gaplar bilan o‘rgan</h1>
+<p>Ingliz, turk, rus, koreys va xitoy tillari. Video darslar, testlar va har oy o‘z tilingda yozilgan sertifikat — hammasi bir joyda.</p></div>
+<div class="box"><h2 id="atitle">Kirish</h2>
+<input id="nm" placeholder="Ismingiz" class="hide" autocomplete="name">
+<input id="em" type="email" placeholder="Email" autocomplete="email">
+<input id="pw" type="password" placeholder="Parol (kamida 4 belgi)" autocomplete="current-password">
+<div id="err" class="note" style="color:var(--bad);min-height:20px"></div>
+<button class="btn" id="go">Kirish</button>
+<p class="note">Hisobingiz yo‘qmi? <button class="link" id="sw">Ro‘yxatdan o‘tish</button></p></div>
+</section>
+<section class="rows">
+<div><h3>Gaplar bilan</h3><p>So‘z yodlash o‘rniga kundalik hayotda ishlatiladigan tayyor gaplar.</p></div>
+<div><h3>YouTube darslar</h3><p>Har til uchun tanlangan video dars qidiruvlari.</p></div>
+<div><h3>Testlar</h3><p>Gapni o‘qing, to‘g‘ri tarjimani toping. Test paytida boshqa sahifaga o‘tilsa, ogohlantirish chiqadi. Sun’iy intellekt ishlatilgani aniqlanmaydi.</p></div>
+<div><h3>Shaxsiy hisob</h3><p>Login, parol va o‘z natijalaringiz shu qurilmada saqlanadi.</p></div>
+</section>
+<h2 style="margin:48px 0 8px">Sertifikat olish sharti</h2>
+<div class="steps"><div><b>2 ta video</b><p class="note">Oy davomida kamida 2 ta video darsni oching.</p></div><div><b>10 ta to‘g‘ri javob</b><p class="note">Testlarda jami 10 ta to‘g‘ri javob bering.</p></div><div><b>Sertifikat</b><p class="note">Sahifadan PDF qilib saqlang.</p></div></div>
+<p class="note">© 2026 Tilyo</p>
+</div>
+
+<div class="wrap hide" id="app">
+<div class="top"><div class="logo"><i></i>Tilyo</div><div><span id="who" class="note"></span> <button class="btn alt" id="out">Chiqish</button></div></div>
+<div class="chips" id="langs"></div>
+<nav class="tabs" id="tabs"></nav>
+<main id="view"></main>
+</div>
+
+<script>
+var L={en:{n:"Ingliz tili",f:"🇬🇧",v:"en-US"},it:{n:"IT ingliz tili",f:"💻",v:"en-US"},tr:{n:"Turk tili",f:"🇹🇷",v:"tr-TR"},ru:{n:"Rus tili",f:"🇷🇺",v:"ru-RU"},ko:{n:"Koreys tili",f:"🇰🇷",v:"ko-KR"},zh:{n:"Xitoy tili",f:"🇨🇳",v:"zh-CN"}};
+var U=["Tanishganimdan xursandman.","Bekat qayerda?","Bu qancha turadi?","Men tushunmadim.","Katta rahmat."];
+var T={en:["Nice to meet you.","Where is the station?","How much is this?","I don't understand.","Thank you very much."],
+tr:["Tanıştığımıza memnun oldum.","İstasyon nerede?","Bu ne kadar?","Anlamadım.","Çok teşekkür ederim."],
+ru:["Приятно познакомиться.","Где находится станция?","Сколько это стоит?","Я не понимаю.","Большое спасибо."],
+ko:["만나서 반갑습니다.","역이 어디예요?","이거 얼마예요?","이해하지 못했어요.","정말 감사합니다."],
+zh:["很高兴认识你。","车站在哪里？","这个多少钱？","我不明白。","非常感谢。"],
+it:["The server is down.","I pushed the code.","Can you review my pull request?","The bug is fixed.","We deploy on Friday."]};
+var ITU=["Server ishlamayapti.","Kodni yukladim.","Pull requestimni ko‘rib chiqa olasizmi?","Xato tuzatildi.","Juma kuni deploy qilamiz."];
+var VQ={en:"learn English phrases beginner",it:"IT English for developers",tr:"Türkçe öğren başlangıç",ru:"learn Russian phrases beginner",ko:"learn Korean phrases beginner",zh:"learn Chinese phrases beginner"};
+var LV=["A1","A2","B1","B2","C1","C2"];
+var D={users:{},cur:null,prog:{},xq:[],xv:[]},mem=null;
+try{mem=localStorage.getItem("tilyo")}catch(e){}
+if(mem){try{D=JSON.parse(mem)}catch(e){}}
+function save(){try{localStorage.setItem("tilyo",JSON.stringify(D))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var G=["Hello","Merhaba","Привет","안녕","你好"],gi=0;
+setInterval(function(){gi=(gi+1)%5;var g=$("greet");g.style.opacity=0;setTimeout(function(){g.textContent=G[gi];g.style.opacity=1},300)},2400);
+var reg=false;
+$("sw").onclick=function(){reg=!reg;$("nm").classList.toggle("hide",!reg);$("atitle").textContent=reg?"Ro‘yxatdan o‘tish":"Kirish";$("go").textContent=reg?"Hisob yaratish":"Kirish";$("sw").textContent=reg?"Kirish":"Ro‘yxatdan o‘tish";$("err").textContent=""};
+$("go").onclick=function(){var e=$("em").value.trim().toLowerCase(),p=$("pw").value,n=$("nm").value.trim();
+if(!e||p.length<4){$("err").textContent="Email va kamida 4 belgili parol kiriting.";return}
+if(reg){if(!n){$("err").textContent="Ismingizni kiriting.";return}if(D.users[e]){$("err").textContent="Bu email band. Kirish tugmasini bosing.";return}D.users[e]={n:n,p:p};D.prog[e]={l:{},v:0,c:0,b:0}}
+else if(!D.users[e]||D.users[e].p!==p){$("err").textContent="Email yoki parol noto‘g‘ri.";return}
+D.cur=e;save();open()};
+$("out").onclick=function(){D.cur=null;save();$("app").classList.add("hide");$("land").classList.remove("hide")};
+var lang="en",lvl="A1",tab="home",P;
+function open(){P=D.prog[D.cur]=D.prog[D.cur]||{l:{},v:0,c:0,b:0};$("land").classList.add("hide");$("app").classList.remove("hide");$("who").textContent=D.users[D.cur].n;draw()}
+function phr(){var a=T[lang].map(function(t,i){return{t:t,u:lang=="it"?ITU[i]:U[i]}});return a}
+function draw(){
+$("langs").innerHTML=Object.keys(L).map(function(k){return'<button class="'+(k==lang?"on":"")+'" data-l="'+k+'">'+L[k].f+" "+L[k].n+"</button>"}).join("")+'<select id="lv" style="width:auto;margin:0" aria-label="Daraja">'+LV.map(function(v){return"<option"+(v==lvl?" selected":"")+">"+v+"</option>"}).join("")+"</select>";
+$("langs").querySelectorAll("button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;qz=null;draw()}});
+$("lv").onchange=function(){lvl=this.value;draw()};
+var tl=[["home","Bosh sahifa"],["ph","Gaplar"],["vid","Videolar"],["test","Test"],["cert","Sertifikat"],["adm","Admin"]];
+$("tabs").innerHTML=tl.map(function(t){return'<button class="'+(t[0]==tab?"on":"")+'" data-t="'+t[0]+'">'+t[1]+"</button>"}).join("");
+$("tabs").querySelectorAll("button").forEach(function(b){b.onclick=function(){tab=b.dataset.t;qz=null;draw()}});
+({home:vHome,ph:vPh,vid:vVid,test:vTest,cert:vCert,adm:vAdm})[tab]()}
+function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang=L[lang].v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function learned(){return(P.l[lang]||[]).length}
+function vHome(){var ph=phr(),i=new Date().getDate()%ph.length,n=learned();
+$("view").innerHTML='<h1 style="font-size:clamp(30px,5vw,48px)">Salom, '+esc(D.users[D.cur].n)+'!</h1><p class="note">'+L[lang].f+" "+L[lang].n+" · "+lvl+'</p>'+
+'<div class="box" style="margin:18px 0"><span class="note">Bugungi foydali gap</span><div class="ph">'+esc(ph[i].t)+'</div><p class="note">'+esc(ph[i].u)+'</p><button class="btn" id="sp">Tinglash</button></div>'+
+'<div class="grid"><div class="stat"><b>'+n+' / 5</b>O‘rganilgan gaplar<div class="bar"><i style="width:'+n*20+'%"></i></div></div><div class="stat"><b>'+P.v+'</b>Ochilgan videolar</div><div class="stat"><b>'+P.c+'</b>To‘g‘ri javoblar</div></div>';
+$("sp").onclick=function(){speak(ph[i].t)}}
+function vPh(){var ph=phr(),dn=P.l[lang]||[];
+$("view").innerHTML='<h2>Amaliy iboralar</h2><p class="note">Gapni tinglang, ma’nosini o‘qing va “O‘rgandim” tugmasini bosing.</p><div class="list">'+ph.map(function(p,i){return'<div><div><span class="serif">'+esc(p.t)+"</span><small>"+esc(p.u)+'</small></div><div><button class="btn alt" data-s="'+i+'">Tinglash</button> <button class="btn" data-d="'+i+'">'+(dn.indexOf(i)>-1?"O‘rganildi ✓":"O‘rgandim")+"</button></div></div>"}).join("")+"</div>";
+$("view").querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){speak(ph[b.dataset.s].t)}});
+$("view").querySelectorAll("[data-d]").forEach(function(b){b.onclick=function(){var k=+b.dataset.d;P.l[lang]=P.l[lang]||[];if(P.l[lang].indexOf(k)<0)P.l[lang].push(k);save();vPh()}})}
+function vVid(){var xs=D.xv.filter(function(v){return v.l==lang}),
+a=[{t:L[lang].n+" — boshlang‘ich darslar",u:"https://www.youtube.com/results?search_query="+encodeURIComponent(VQ[lang])}].concat(xs.map(function(v){return{t:v.t+" ("+v.lv+")",u:v.u}}));
+$("view").innerHTML='<h2>Video darslar</h2><p class="note">Havolalar YouTube’da yangi oynada ochiladi. Tashqi saytdagi kontent va reklamaga Tilyo javob bermaydi.</p><div class="list">'+a.map(function(v,i){return'<div><span>'+esc(v.t)+'</span><a class="btn" target="_blank" rel="noopener" href="'+esc(v.u)+'" data-v="1">Ochish</a></div>'}).join("")+"</div>";
+$("view").querySelectorAll("[data-v]").forEach(function(b){b.onclick=function(){P.v++;save()}})}
+var qz=null;
+function vTest(){
+if(!qz){var ph=phr(),all=ph.map(function(p){return{q:p.t,o:[p.u].concat(ph.filter(function(x){return x.u!=p.u}).map(function(x){return x.u}).sort(function(){return Math.random()-.5}).slice(0,2)),a:p.u}});
+D.xq.filter(function(q){return q.l==lang&&q.lv==lvl}).forEach(function(q){all.push({q:q.q,o:q.o,a:q.a})});
+all=all.sort(function(){return Math.random()-.5}).slice(0,5).map(function(q){q.o=q.o.slice().sort(function(){return Math.random()-.5});return q});qz={q:all,i:0,s:0,w:false}}
+if(qz.i>=qz.q.length){if(qz.s>P.b)P.b=qz.s;save();$("view").innerHTML='<h2>Natija: '+qz.s+" / "+qz.q.length+'</h2><p class="note">Jami to‘g‘ri javoblaringiz: '+P.c+'.</p><button class="btn" id="re">Qayta topshirish</button>';$("re").onclick=function(){qz=null;vTest()};return}
+var q=qz.q[qz.i];
+$("view").innerHTML='<h2>Gaplar testi</h2><p class="note">To‘g‘ri tarjimani tanlang. Savol '+(qz.i+1)+" / "+qz.q.length+'</p><div id="wn"></div><div class="ph">'+esc(q.q)+'</div>'+q.o.map(function(o,i){return'<button class="opt" data-o="'+i+'">'+esc(o)+"</button>"}).join("")+'<p class="note">Test paytida boshqa sahifaga o‘tilsa, ogohlantirish chiqadi.</p>';
+$("view").querySelectorAll(".opt").forEach(function(b){b.onclick=function(){if(qz.done)return;qz.done=1;var ok=q.o[b.dataset.o]==q.a;if(ok){qz.s++;P.c++;b.classList.add("ok")}else{b.classList.add("no");$("view").querySelectorAll(".opt").forEach(function(x){if(q.o[x.dataset.o]==q.a)x.classList.add("ok")})}save();setTimeout(function(){qz.i++;qz.done=0;vTest()},1000)}})}
+document.addEventListener("visibilitychange",function(){if(document.hidden&&tab=="test"&&qz&&qz.i<qz.q.length)qz.w=true;else if(!document.hidden&&qz&&qz.w){qz.w=false;var w=$("wn");if(w)w.innerHTML='<div class="warn">Ogohlantirish: test paytida sahifadan chiqdingiz.</div>'}});
+function vCert(){var ok=P.v>=2&&P.c>=10,d=new Date().toLocaleDateString("uz-UZ",{month:"long",year:"numeric"});
+$("view").innerHTML='<h2>Oylik sertifikat</h2><p class="note">Shart: kamida 2 ta video va 10 ta to‘g‘ri javob.</p>'+
+'<div class="grid" style="margin:14px 0"><div class="stat"><b>'+Math.min(P.v,2)+' / 2</b>Videolar</div><div class="stat"><b>'+Math.min(P.c,10)+' / 10</b>To‘g‘ri javoblar</div><div class="stat"><b>'+P.b+'</b>Eng yaxshi test (5 dan)</div></div>'+
+(ok?'<div class="cert"><h2>Certificate of Achievement</h2><p>This certificate is proudly presented to</p><div class="nm">'+esc(D.users[D.cur].n)+'</div><p>for successfully completing the monthly language learning goal in</p><h3 style="font-size:28px">'+L[lang].n+'</h3><p class="note">'+d+'</p></div><p class="note noprint">PDF qilib saqlash uchun brauzer menyusidan “Chop etish” ni tanlang.</p>':'<p>Sertifikat hali ochilmagan. Videolarni oching va testlarda to‘g‘ri javob bering.</p>')}
+function vAdm(){
+$("view").innerHTML='<div class="warn">Demo rejim: admin bo‘limi barcha kirgan foydalanuvchilarga ochiq, ma’lumot shu brauzerda saqlanadi.</div><div class="grid" style="grid-template-columns:1fr 1fr"><div class="box"><h3>Test savoli qo‘shish</h3><p class="note">'+L[lang].n+" · "+lvl+'</p><input id="aq" placeholder="Savol"><input id="a1" placeholder="Javob 1"><input id="a2" placeholder="Javob 2"><input id="a3" placeholder="Javob 3"><select id="ac"><option value="0">To‘g‘ri: 1</option><option value="1">To‘g‘ri: 2</option><option value="2">To‘g‘ri: 3</option></select><button class="btn" id="bq">Testga qo‘shish</button></div><div class="box"><h3>Video qo‘shish</h3><p class="note">'+L[lang].n+" · "+lvl+'</p><input id="vt" placeholder="Dars mavzusi"><input id="vu" placeholder="YouTube havolasi"><button class="btn" id="bv">Videoga qo‘shish</button></div></div><p class="note">Qo‘shilgan: '+D.xq.length+" ta savol, "+D.xv.length+" ta video.</p>";
+$("bq").onclick=function(){var o=[$("a1").value.trim(),$("a2").value.trim(),$("a3").value.trim()];if(!$("aq").value.trim()||o.some(function(x){return!x}))return;D.xq.push({l:lang,lv:lvl,q:$("aq").value.trim(),o:o,a:o[+$("ac").value]});save();vAdm()};
+$("bv").onclick=function(){var u=$("vu").value.trim();if(!$("vt").value.trim()||!/^https?:\/\//.test(u))return;D.xv.push({l:lang,lv:lvl,t:$("vt").value.trim(),u:u});save();vAdm()}}
+if(D.cur&&D.users[D.cur])open();
+</script>
+</body>
+</html>
